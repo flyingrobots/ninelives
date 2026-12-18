@@ -1,5 +1,7 @@
 # Nine Lives 🐱
 
+[![GitHub stars](https://img.shields.io/github/stars/flyingrobots/ninelives?style=social)](https://github.com/flyingrobots/ninelives) If Nine Lives is useful to you, a star on GitHub helps other people find it.
+
 > Tower-native fractal supervision for async Rust — autonomous, self-healing Services via composable policy algebra.
 
 <img alt="ninelives" src="https://github.com/user-attachments/assets/354f1818-c1c5-4e0a-ba1d-30382db5705f" />
